@@ -15,7 +15,8 @@ Nous collectons uniquement des informations en cas de panne de votre mobile lors
 * Quelle connexion était active (WiFi ou réseau mobile),
 * Le crash-log décrivant dans quelle section du code le crash s’est produit.
 
+Nous ne collectons aucune information personnelle identifiable . Nous ne vendons pas, n’échangeons ni transférons ces informations à des tiers. Cependant, Tradiz s’appuie sur des logiciels fournis par d’autres éditeurs ; leurs règles de confidentialité sont aussi applicables.
+
 # Publicité
 Tradiz se finance grâce à la publicité (publicité de type Google Admob par exemple). De la publicité peut donc apparaître dans les services de Tradiz. La gestion de la publicité s'effectue de manière automatique et pourrait être ciblée sur la base des informations dont nous disposons (langue, adresse IP, identifiant publicitaire). Les informations permettant le ciblage publicitaire ne sont pas traitées manuellement.
 
-Nous ne collectons aucune information personnelle identifiable . Nous ne vendons pas, n’échangeons ni transférons ces informations à des tiers. Cependant, Tradiz s’appuie sur des logiciels fournis par d’autres éditeurs ; leurs règles de confidentialité sont aussi applicables.
