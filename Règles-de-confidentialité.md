@@ -1,5 +1,5 @@
 # Règles de confidentialité
-MesseExtra est éditée par GingerSquirrel, dev sur son temps libre. Le terme MesseExtra s’applique à l’application pour mobile ou tablette Android et IOS nommée « MesseExtra ».
+Tradiz est éditée par GingerSquirrel, dev sur son temps libre. Le terme Tradiz s’applique à l’application pour mobile ou tablette Android et IOS nommée « Tradiz ».
 
 # Données personnelles
 Depuis notre Application, nous ne collectons aucune donnée personnelle (par exemple: les noms, les adresses, les numéros de téléphone, les adresses de courrier électronique ou les adresses IP complètes).
@@ -15,4 +15,4 @@ Nous collectons uniquement des informations en cas de panne de votre mobile lors
 * Quelle connexion était active (WiFi ou réseau mobile),
 * Le crash-log décrivant dans quelle section du code le crash s’est produit.
 
-Nous ne collectons aucune information personnelle identifiable . Nous ne vendons pas, n’échangeons ni transférons ces informations à des tiers. Cependant, MesseExtra s’appuie sur des logiciels fournis par d’autres éditeurs ; leurs règles de confidentialité sont aussi applicables.
+Nous ne collectons aucune information personnelle identifiable . Nous ne vendons pas, n’échangeons ni transférons ces informations à des tiers. Cependant, Tradiz s’appuie sur des logiciels fournis par d’autres éditeurs ; leurs règles de confidentialité sont aussi applicables.
